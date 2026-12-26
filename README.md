@@ -186,7 +186,7 @@ Listen-only mode allows reception testing without RF forwarding. MQTT remains ac
 
 ## Experimental status and disclaimer
 
-The original radio bridge, not the MQTT extension, was tested with the latest Meshtastic and MeshCore LoRa firmware versions available in November 2026. This is a historical test reference, not a guarantee of compatibility with every device or later firmware release.
+The original radio bridge, and the MQTT extension, was tested with the latest Meshtastic and MeshCore LoRa firmware versions available in November 2026. This is a historical test reference, not a guarantee of compatibility with every device or later firmware release.
 
 **This software is experimental and provided AS IS. No technical assistance or support is offered, and no warranty or guarantee of correct operation, availability, compatibility or message delivery is provided. Use it at your own risk.**
 
